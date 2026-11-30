@@ -44,7 +44,7 @@ At the end of a session you get:
 - **Impact/effort matrix.** DO FIRST / PLAN CAREFULLY / IF TIME / SKIP quadrants, with deterministic placement from severity + effort.
 - **NOT in scope.** One-line reason per deferred or cap-exceeded item.
 - **What already exists.** Underused utilities, helpers, and patterns already in the codebase.
-- **Deferred work → Beads.** Ready-to-run `bd create` commands linked with `bd dep add`, confirmed in a single batched prompt.
+- **Deferred work → Beads.** Ready-to-run `br create` commands linked with `br dep add`, confirmed in a single batched prompt.
 - **Diagrams.** ASCII for dependency graphs, data flow, and state machines, plus a list of files that need inline diagrams.
 - **Failure modes.** Realistic production failures per codepath: test covers it, handling exists, failure silent or visible. Rows marked `no / no / silent` escalate to critical.
 - **Migration / rollback.** For every L blast-radius change: incremental plan, rollback, coexistence, verification.
@@ -129,7 +129,7 @@ From there, each section ends with a single section-close question: Approve, Rev
 ## Requirements
 
 - An AI coding agent that supports the skill format (Claude Code, or anything that reads `SKILL.md` frontmatter and the `AskUserQuestion` / `Read` / `Grep` / `Glob` / `Bash` tools).
-- Optional: [beads](https://github.com/steveyegge/beads) (`bd`) if you want the "Deferred work → Beads" section to actually file issues. Without it, the same commands print as a plain checklist.
+- Optional: [beads](https://github.com/Dicklesworthstone/beads_rust) (`br`) if you want the "Deferred work → Beads" section to actually file issues. Without it, the same commands print as a plain checklist.
 
 ## Limitations
 

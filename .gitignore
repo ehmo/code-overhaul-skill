@@ -3,6 +3,6 @@ codedb.snapshot
 .scratch-pad.md
 .claude/
 
-# Dolt database files (added by bd init)
+# Dolt database files (added by br init)
 .dolt/
 *.db
